@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="בנחת — ייעוץ למשכנתא חדשה ולמחזור משכנתא, מתוך הסתכלות על התמונה הפיננסית המלאה של המשפחה. ליווי אישי, שקוף וברור מול הבנקים.">
-  <title>בנחת | ייעוץ למשכנתאות ותכנון פיננסי משפחתי</title>
+  <title>צורי לחמי | יועץ משכנתאות ומתכנן פיננסי למשפחות | בנחת</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
@@ -131,19 +131,28 @@
     @media(max-width:320px){.container{width:calc(100% - 20px)}.nav .btn{font-size:11px;padding:7px 8px}.brand img{max-width:105px;height:auto}}
     @media(forced-colors:active){.btn,.eyebrow,.step-num{border:1px solid ButtonText}.skip-link{border:3px solid ButtonText}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+    /* Service tabs */
+    .tabs{display:flex;gap:6px;margin-inline:auto}
+    .tabs a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;color:rgba(248,244,233,.86);font-weight:700;font-size:16px;border-bottom:3px solid transparent}
+    .tabs a:hover{color:var(--lime)}
+    .tabs a[aria-current="page"]{color:var(--lime);border-bottom-color:var(--lime)}
+    section[id]{scroll-margin-top:80px}
+    @media(max-width:700px){.nav-inner{flex-wrap:wrap;height:auto;gap:0 8px}.nav .brand{height:62px}.tabs{order:3;width:100%;margin:0;gap:0;border-top:1px solid rgba(255,255,255,.12)}.tabs a{flex:1;padding:0 6px;font-size:15px;text-align:center}.hero{padding-top:150px!important}section[id]{scroll-margin-top:120px}}
   </style>
 </head>
 <body>
   <nav class="nav" aria-label="ניווט ראשי">
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="בנחת - חזרה לראש העמוד"><img src="logo-header.png.PNG" alt="בנחת" decoding="async"></a>
+      <div class="tabs"><a href="./" aria-current="page">ייעוץ משכנתאות</a><a href="planning/">תכנון פיננסי למשפחות</a></div>
       <a class="btn" href="https://wa.me/972526996736?text=%D7%94%D7%99%D7%99%20%D7%A6%D7%95%D7%A8%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A7%D7%A6%D7%A8%D7%94%20%D7%91%D7%A0%D7%95%D7%A9%D7%90%20%D7%94%D7%9E%D7%A9%D7%9B%D7%A0%D7%AA%D7%90%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener noreferrer" aria-label="לתיאום שיחת היכרות ב-WhatsApp, נפתח בחלון חדש">לתיאום שיחת היכרות<span class="sr-only"> (נפתח בחלון חדש)</span></a>
     </div>
   </nav>
 
   <main id="main-content" tabindex="-1">
       <div id="top" aria-hidden="true"></div>
-    <header class="hero"><div class="container hero-grid"><div><p class="eyebrow">ייעוץ למשכנתא חדשה • מחזור משכנתא</p><h1>משכנתא שמתאימה למשפחה שלכם.</h1><p class="hero-copy"><span class="hero-copy-main">תכנון נכון של המשכנתא כחלק מהתמונה הפיננסית המלאה של המשפחה.</span><br><strong>ליווי אישי, ברור ובנחת.</strong></p><div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/972526996736?text=%D7%94%D7%99%D7%99%20%D7%A6%D7%95%D7%A8%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A7%D7%A6%D7%A8%D7%94%20%D7%91%D7%A0%D7%95%D7%A9%D7%90%20%D7%94%D7%9E%D7%A9%D7%9B%D7%A0%D7%AA%D7%90%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener noreferrer" aria-label="בואו נדבר על המשכנתא שלכם ב-WhatsApp, נפתח בחלון חדש">בואו נדבר על המשכנתא שלכם<span class="sr-only"> (נפתח בחלון חדש)</span></a></div><p class="microcopy">תכנון ומחזור משכנתאות • תכנון פיננסי משפחתי</p></div></div></header>
+    <header class="hero"><div class="container hero-grid"><div><p class="eyebrow">צורי לחמי<br>יועץ משכנתאות ומתכנן פיננסי למשפחות</p><h1>משכנתא שמתאימה למשפחה שלכם.</h1><p class="hero-copy"><span class="hero-copy-main">תכנון נכון של המשכנתא כחלק מהתמונה הפיננסית המלאה של המשפחה.</span><br><strong>ליווי אישי, ברור ובנחת.</strong></p><div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/972526996736?text=%D7%94%D7%99%D7%99%20%D7%A6%D7%95%D7%A8%D7%99%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%AA%D7%90%D7%9D%20%D7%A9%D7%99%D7%97%D7%AA%20%D7%94%D7%99%D7%9B%D7%A8%D7%95%D7%AA%20%D7%A7%D7%A6%D7%A8%D7%94%20%D7%91%D7%A0%D7%95%D7%A9%D7%90%20%D7%94%D7%9E%D7%A9%D7%9B%D7%A0%D7%AA%D7%90%20%D7%A9%D7%9C%D7%99" target="_blank" rel="noopener noreferrer" aria-label="בואו נדבר על המשכנתא שלכם ב-WhatsApp, נפתח בחלון חדש">בואו נדבר על המשכנתא שלכם<span class="sr-only"> (נפתח בחלון חדש)</span></a></div><p class="microcopy">משכנתא חדשה • מחזור משכנתא</p></div></div></header>
 
     <section class="section why" id="approach">
       <div class="container why-grid">
@@ -197,10 +206,11 @@
 
     <section class="section about" id="about">
       <div class="container about-grid">
-        <div><img src="profile-tzuri.jpg" alt="צורי לחמי, יועץ משכנתאות" loading="lazy" decoding="async"></div>
+        <div><img src="profile-tzuri.jpg" alt="צורי לחמי, יועץ משכנתאות ומתכנן פיננסי למשפחות" loading="lazy" decoding="async"></div>
         <div>
           <span class="eyebrow">נעים להכיר</span>
           <h2 class="section-title">אני צורי לחמי</h2>
+          <p><strong>יועץ משכנתאות ומתכנן פיננסי למשפחות</strong></p>
           <p>הגעתי לעולם המשכנתאות מתוך עולם ההייטק, שבו למדתי לעבוד בצורה יסודית, לרדת לפרטים, לנתח מספרים ולקבל החלטות באחריות.</p>
           <p>לאחר הכשרה מקצועית בייעוץ משכנתאות אצל אורן שלו במכללת פוקוס, בחרתי להביא לתחום גישה שמחברת בין המספרים לבין החיים עצמם: לא רק לסגור משכנתא, אלא לוודא שהיא מתאימה למשפחה ולדרך שאליה היא רוצה להתקדם.</p>
           <p>אני מלווה משכנתאות חדשות ומחזורי משכנתא באופן אישי, בשקיפות ובגובה העיניים, עם מקום לשאלות ובלי לחץ מיותר.</p>
@@ -271,7 +281,7 @@
         <h3>מטרות השימוש במידע</h3>
         <ul>
           <li>מענה לפנייה ותיאום שיחת היכרות.</li>
-          <li>בחינת התאמה לשירותי ייעוץ משכנתאות ותכנון פיננסי משפחתי.</li>
+          <li>בחינת התאמה לשירותי ייעוץ משכנתאות ותכנון פיננסי למשפחות.</li>
           <li>מתן השירות, ניהול הקשר ותיעודו, בכפוף להסכמה ולהתקשרות עם הלקוח.</li>
           <li>עמידה בחובות חוקיות, שמירה על אבטחת המידע והגנה על זכויות משפטיות.</li>
         </ul>
@@ -299,7 +309,7 @@
   </main>
 
   <footer>
-    <div class="container"><strong>בנחת</strong> | ייעוץ משכנתאות ותכנון פיננסי משפחתי<br>המידע באתר כללי ואינו מהווה התחייבות לקבלת אשראי או לתנאים מסוימים.
+    <div class="container"><strong>בנחת</strong> | ייעוץ משכנתאות ותכנון פיננסי למשפחות<br>המידע באתר כללי ואינו מהווה התחייבות לקבלת אשראי או לתנאים מסוימים.
       <div class="footer-links"><button type="button" id="open-accessibility" aria-controls="accessibility" aria-expanded="false">הצהרת נגישות</button><button type="button" id="open-privacy" aria-controls="privacy" aria-expanded="false">מדיניות פרטיות</button><a href="mailto:tzuri@benachat-finance.co.il">יצירת קשר בדוא״ל</a></div>
       <div id="a11y-status" class="sr-only" aria-live="polite"></div></div>
   </footer>
